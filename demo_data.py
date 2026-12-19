@@ -29,8 +29,8 @@ FINDINGS = {
         "Leaver notification is a manual email from HR to the service desk with no ticket "
         "raised, no SLA and no reconciliation between HR records and Active Directory.",
         "Active credentials held by former staff allow unauthorised access to special category "
-        "health data. Post-termination logons already evidenced constitute a reportable "
-        "personal data breach exposure under UK GDPR Art. 33.",
+        "health data. The two logons after leaving may be personal data breaches and have to "
+        "be assessed against the 72 hour reporting duty in UK GDPR Art. 33.",
         "Automate leaver de-provisioning from the HR system to Active Directory. As an interim "
         "control, implement a monthly reconciliation of the HR leaver report against enabled "
         "accounts, with exceptions reported to the IG committee. Investigate the two "
@@ -101,8 +101,9 @@ FINDINGS = {
         "In a ransomware scenario the organisation cannot demonstrate that clinical systems can "
         "be recovered within the stated RTO. Unvalidated backups are a recurring cause of "
         "extended clinical downtime.",
-        "Perform a full restore test of the EHR and PACS to an isolated environment within 60 "
-        "days, measure actual recovery time against RTO, and repeat at least annually. Report "
+        "Within 7 days, confirm the last good EHR backup is readable and approve funding for "
+        "an isolated recovery environment. Then perform a full restore test of the EHR and "
+        "PACS, measure actual recovery time against RTO, and repeat at least annually. Report "
         "the result to the board.",
         "Infrastructure Manager",
         d(7),
@@ -161,13 +162,13 @@ FINDINGS = {
     ),
     "AWR-01": (
         "partial",
-        "Annual data security training completion was 87% against the 95% DSPT threshold. "
+        "Annual data security training completion was 87% against the organisation's 95% target. "
         "Completion among medical staff was 71% and among board members 60%. Non-completion is "
         "not escalated to line managers.",
         "Training is assigned via the LMS but completion is not linked to appraisal or to "
         "system access, and no escalation route exists.",
-        "The organisation does not meet the DSPT training standard, which affects the toolkit "
-        "submission. Untrained staff are materially more likely to fall to phishing.",
+        "The organisation misses its own training target, and the gap is widest among senior "
+        "staff. Untrained staff are materially more likely to fall to phishing.",
         "Escalate non-completion to line managers at 30 days and to executive leads at 60 days. "
         "Link completion to the appraisal process. Report completion rates by staff group "
         "monthly to the IG committee.",
@@ -318,11 +319,20 @@ FINDINGS = {
     ),
 }
 
-NOT_APPLICABLE = {
-    "RSK-04": "The organisation is an independent provider and is not required to submit the "
-              "DSPT; the equivalent assurance is provided through ISO 27001 certification, "
-              "which was verified as current. Cyber Essentials Plus and ICO registration were "
-              "confirmed in date.",
+NOT_APPLICABLE = {}
+
+PASSES = {
+    "RSK-04": "ISO 27001 and Cyber Essentials Plus certificates and the ICO registration were in "
+              "date. The organisation is privately funded with no NHS contract, so no DSPT "
+              "submission is required.",
+}
+
+# Targets later than the standard deadline need a recorded reason.
+DUE_DATE_REASONS = {
+    "LOG-02": "Audit queries have to be built. The 3 known cases are reviewed within 7 days.",
+    "VUL-03": "Hosts cannot be replaced in 7 days. Network isolation is the interim control.",
+    "END-04": "Depends on manufacturers. Default credentials are changed within 7 days.",
+    "RSK-02": "The stage gate needs a procurement change. No go-live is approved meanwhile.",
 }
 
 # Scope limitation - agreed with management, reported as untested.
@@ -336,7 +346,7 @@ def build_demo(checklist_path: Path) -> Audit:
         site="Head office, 3 clinical sites and hosted data centre",
         lead_auditor="A. Tony, Lead IT Auditor",
         period_start=(TODAY.replace(day=1) - timedelta(days=365)).isoformat(),
-        period_end=TODAY.isoformat(),
+        period_end=(TODAY.replace(day=1) - timedelta(days=1)).isoformat(),
         scope_notes=(
             "Fieldwork covered central IT infrastructure, the electronic health record, PACS, "
             "the practice management system and supporting cloud services. Clinical practice, "
@@ -366,7 +376,7 @@ def build_demo(checklist_path: Path) -> Audit:
         if cid in FINDINGS:
             status, obs, cause, risk, action, owner, due, sample = FINDINGS[cid]
             audit.record(
-                cid, status, observation=obs, root_cause=cause, risk_statement=risk,
+                cid, status, due_date_reason=DUE_DATE_REASONS.get(cid, ""), observation=obs, root_cause=cause, risk_statement=risk,
                 corrective_action=action, action_owner=owner, due_date=due,
                 sample_size=sample, evidence_ref=f"WP-{cid}",
                 management_response="Accepted." if status == "non_compliant" else
@@ -374,7 +384,9 @@ def build_demo(checklist_path: Path) -> Audit:
             )
             continue
         audit.record(cid, "compliant",
-                     observation="Control tested and found to be operating effectively; no "
-                                 "exceptions identified in the sample.",
+                     observation=PASSES.get(
+                         cid, "No exceptions in this example. Item level results are not "
+                              "included for controls that passed."),
+                     sample_size="As set out in the test procedure",
                      evidence_ref=f"WP-{cid}")
     return audit

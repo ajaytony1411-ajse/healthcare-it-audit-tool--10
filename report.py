@@ -380,6 +380,8 @@ def render_html(audit: Audit, out_path: str | Path, docx_href: str | None = None
         sev = row["severity"]
         cls = "finding partial" if res.status == "partial" else "finding"
         due = e(res.due_date)
+        if res.due_date_reason:
+            due += f"<br><span class='sub'>Later than standard: {e(res.due_date_reason)}</span>"
         if check["id"] in overdue_ids:
             due = f'<span class="overdue">{due} &mdash; OVERDUE</span>'
         p.append(f"""
@@ -543,6 +545,8 @@ def render_markdown(audit: Audit, out_path: str | Path) -> Path:
     for i, row in enumerate(findings, 1):
         check, res, section = row["check"], row["result"], row["section"]
         due = res.due_date + (" — **OVERDUE**" if check["id"] in overdue_ids else "")
+        if res.due_date_reason:
+            due += f". Later than standard: {res.due_date_reason}"
         m.append(f"### Finding {i:02d} · {check['id']} — {check['title']}\n")
         m.append(f"`{row['severity'].upper()}` · **{STATUSES[res.status]}** · "
                  f"{section['id']} – {section['title']}\n")
@@ -699,6 +703,8 @@ def render_docx(audit: Audit, out_path: str | Path) -> Path:
                space_after=100)
 
         due = res.due_date + (" — OVERDUE" if check["id"] in overdue_ids else "")
+        if res.due_date_reason:
+            due += f". Later than standard: {res.due_date_reason}"
         detail = [("Control objective", check["control_objective"]),
                   ("Test performed", check["test_procedure"]),
                   ("Sample", res.sample_size), ("Observation", res.observation),

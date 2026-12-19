@@ -16,12 +16,12 @@ No dependencies — Python 3.10+ standard library only.
 The full styled report as the tool produces it. Same thing as
 [Markdown](docs/EXAMPLE_REPORT.md) if you'd rather stay in the repo.
 
-A complete engagement against a fictional auditee: 58 controls tested, 18 findings, scored
+A complete engagement against a fictional auditee: 57 of 58 controls tested, 18 findings, scored
 by domain, with a full corrective action plan. That is the tool's actual output, not a mockup.
 
 ## Quick look
 
-Generate a fully worked example engagement (fictional auditee, 58 controls, 18 findings):
+Generate a fully worked example engagement (fictional auditee, 57 of 58 controls tested, 18 findings):
 
 ```bash
 python audit.py demo
@@ -103,7 +103,12 @@ not applicable are excluded from the denominator, so scope decisions don't disto
 
 **Assurance rating** — ≥95% Substantial · ≥80% Reasonable · ≥60% Limited · below that,
 No assurance. The overall opinion is floored at Limited where any critical finding exists,
-regardless of score, so a good average can't bury a serious failure.
+regardless of score, so a good average can't bury a serious failure. A score below 60% is
+always No assurance.
+
+**File review.** Before issue, `status` and `report` list anything a reviewer would send back:
+a pass or a failure with no sample or evidence reference, a finding with no cause or owner, and a
+target date later than the standard deadline with no recorded reason.
 
 **Finding severity** takes the control's severity where the control is absent or ineffective,
 and drops one level where the control exists but operates with gaps. Auditor judgement
@@ -130,6 +135,12 @@ low 90. Actions past their date are flagged as overdue in the report and in `sta
 Each control specifies a control objective, a test procedure with sample guidance, the
 evidence to request, a severity, and its framework mappings.
 
+**DSPT mapping.** Controls map to the ten National Data Guardian standards, not to numbered
+assertions, because assertion numbers change between toolkit versions. NHS trusts, ICBs and some
+other bodies now use a version based on the Cyber Assessment Framework, which is not mapped here.
+Version 1.0 used assertion numbers that did not match the published toolkit, and listed the NIS
+Regulations without mapping any control to them. Both were corrected in version 1.1.
+
 ## Using a different programme
 
 The checklist is plain JSON — copy it, edit it, and point at it:
@@ -153,7 +164,7 @@ Structure:
       "test_procedure": "how the auditor tests it",
       "evidence_expected": ["..."],
       "severity": "critical|high|medium|low",
-      "mappings": {"iso27001": "A.5.2", "dspt": "1.3"}
+      "mappings": {"iso27001": "A.5.2", "dspt": "Standard 1"}
     }]
   }]
 }
@@ -171,6 +182,7 @@ a PCI DSS assessment or a supplier audit if you swap the JSON.
 | `report.py` | HTML, Markdown and CSV rendering |
 | `demo_data.py` | The worked example engagement |
 | `checklists/healthcare_it_grc.json` | The control programme |
+| `tests/` | Scoring, file review and mapping tests: `python -m unittest discover -s tests` |
 | `docs/EXAMPLE_REPORT.md` | The worked example, rendered |
 
 ## Note

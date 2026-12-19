@@ -2,21 +2,20 @@
   "entity": "Northgate Health Group",
   "site": "Head office, 3 clinical sites and hosted data centre",
   "lead_auditor": "A. Tony, Lead IT Auditor",
-  "period_start": "2025-07-01",
-  "period_end": "2026-07-28",
+  "period_start": "2025-12-01",
+  "period_end": "2026-11-30",
   "framework": {
     "framework_id": "HC-IT-GRC-2026",
     "framework_name": "Healthcare IT & Information Security Audit Programme",
-    "version": "1.0",
+    "version": "1.1",
     "jurisdiction": "United Kingdom",
     "scope_statement": "Audit of information technology general controls (ITGC) and information security controls supporting the delivery and administration of clinical care, including systems processing special category health data.",
     "primary_frameworks": [
       "ISO/IEC 27001:2022 Annex A",
-      "NHS Data Security and Protection Toolkit (DSPT)",
+      "NHS Data Security and Protection Toolkit (mapped to the ten National Data Guardian standards)",
       "Cyber Essentials / Cyber Essentials Plus",
       "UK GDPR & Data Protection Act 2018",
-      "NIS Regulations 2018 (where applicable)",
-      "HIPAA Security Rule 45 CFR 164 (cross-reference for US-linked entities)"
+      "HIPAA 45 CFR 164 (cross-reference for US-linked entities)"
     ],
     "severity_sla_days": {
       "critical": 7,
@@ -43,9 +42,9 @@
             "severity": "high",
             "mappings": {
               "iso27001": "A.5.2, A.5.4",
-              "dspt": "Assertion 1.3",
               "uk_gdpr": "Art. 24",
-              "hipaa_security": "164.308(a)(2)"
+              "hipaa_security": "164.308(a)(2)",
+              "dspt": "Standard 1"
             }
           },
           {
@@ -60,9 +59,9 @@
             "severity": "medium",
             "mappings": {
               "iso27001": "A.5.1",
-              "dspt": "Assertion 1.1",
               "uk_gdpr": "Art. 24(2)",
-              "hipaa_security": "164.316(a)"
+              "hipaa_security": "164.316(a)",
+              "dspt": "Standard 1"
             }
           },
           {
@@ -77,8 +76,8 @@
             "severity": "medium",
             "mappings": {
               "iso27001": "A.5.10, A.6.2",
-              "dspt": "Assertion 1.1",
-              "hipaa_security": "164.316(b)(2)"
+              "hipaa_security": "164.316(b)(2)",
+              "dspt": "Standard 2"
             }
           },
           {
@@ -94,8 +93,8 @@
             "severity": "high",
             "mappings": {
               "iso27001": "A.5.9",
-              "dspt": "Assertion 1.4",
-              "hipaa_security": "164.310(d)(1)"
+              "hipaa_security": "164.310(d)(1)",
+              "dspt": "Standard 8"
             }
           }
         ]
@@ -117,8 +116,8 @@
             "severity": "high",
             "mappings": {
               "iso27001": "Clause 6.1, A.5.7",
-              "dspt": "Assertion 1.6",
-              "uk_gdpr": "Art. 32(1)"
+              "uk_gdpr": "Art. 32(1)",
+              "dspt": "Standard 1"
             }
           },
           {
@@ -134,8 +133,8 @@
             "severity": "critical",
             "mappings": {
               "iso27001": "A.5.34",
-              "dspt": "Assertion 3.4",
-              "uk_gdpr": "Art. 35"
+              "uk_gdpr": "Art. 35",
+              "dspt": "Standard 1"
             }
           },
           {
@@ -151,8 +150,8 @@
             "severity": "high",
             "mappings": {
               "iso27001": "A.8.8, A.8.29",
-              "dspt": "Assertion 9.4",
-              "hipaa_security": "164.308(a)(8)"
+              "hipaa_security": "164.308(a)(8)",
+              "dspt": "Standard 9"
             }
           },
           {
@@ -167,8 +166,8 @@
             ],
             "severity": "medium",
             "mappings": {
-              "dspt": "All assertions",
-              "uk_gdpr": "DPA 2018 s.137"
+              "uk_gdpr": "DPA 2018 s.137",
+              "dspt": "All standards"
             }
           }
         ]
@@ -191,8 +190,8 @@
             "severity": "critical",
             "mappings": {
               "iso27001": "A.5.16, A.5.18, A.6.5",
-              "dspt": "Assertion 4.2",
-              "hipaa_security": "164.308(a)(3)(ii)(C)"
+              "hipaa_security": "164.308(a)(3)(ii)(C)",
+              "dspt": "Standard 4"
             }
           },
           {
@@ -208,8 +207,8 @@
             "severity": "critical",
             "mappings": {
               "iso27001": "A.8.2, A.5.18",
-              "dspt": "Assertion 4.5",
-              "hipaa_security": "164.308(a)(4)"
+              "hipaa_security": "164.308(a)(4)",
+              "dspt": "Standard 4"
             }
           },
           {
@@ -224,8 +223,8 @@
             "severity": "critical",
             "mappings": {
               "iso27001": "A.8.5",
-              "dspt": "Assertion 4.5",
-              "cyber_essentials": "Secure Configuration / User Access Control"
+              "cyber_essentials": "Secure Configuration / User Access Control",
+              "dspt": "Standard 4"
             }
           },
           {
@@ -241,8 +240,8 @@
             "severity": "high",
             "mappings": {
               "iso27001": "A.5.18",
-              "dspt": "Assertion 4.3",
-              "hipaa_security": "164.308(a)(4)(ii)(C)"
+              "hipaa_security": "164.308(a)(4)(ii)(C)",
+              "dspt": "Standard 4"
             }
           },
           {
@@ -258,8 +257,8 @@
             "severity": "high",
             "mappings": {
               "iso27001": "A.5.16",
-              "dspt": "Assertion 4.4",
-              "hipaa_security": "164.312(a)(2)(i)"
+              "hipaa_security": "164.312(a)(2)(i)",
+              "dspt": "Standard 4"
             }
           }
         ]
@@ -281,8 +280,8 @@
             "severity": "high",
             "mappings": {
               "iso27001": "A.5.34",
-              "dspt": "Assertion 1.2",
-              "uk_gdpr": "Art. 30, Art. 9(2)(h)"
+              "uk_gdpr": "Art. 30, Art. 9(2)(h)",
+              "dspt": "Standard 1"
             }
           },
           {
@@ -298,8 +297,8 @@
             "severity": "medium",
             "mappings": {
               "iso27001": "A.5.33, A.8.10",
-              "dspt": "Assertion 3.3",
-              "uk_gdpr": "Art. 5(1)(e)"
+              "uk_gdpr": "Art. 5(1)(e)",
+              "dspt": "Standard 1"
             }
           },
           {
@@ -314,8 +313,8 @@
             ],
             "severity": "high",
             "mappings": {
-              "dspt": "Assertion 3.2",
-              "uk_gdpr": "Art. 12(3), Art. 15"
+              "uk_gdpr": "Art. 12(3), Art. 15",
+              "dspt": "Standard 1"
             }
           },
           {
@@ -331,7 +330,8 @@
             "severity": "high",
             "mappings": {
               "iso27001": "A.5.34",
-              "uk_gdpr": "Art. 44-46"
+              "uk_gdpr": "Art. 44-46",
+              "dspt": "Standard 1"
             }
           }
         ]
@@ -355,7 +355,8 @@
             "mappings": {
               "iso27001": "A.8.20, A.8.22",
               "cyber_essentials": "Firewalls",
-              "hipaa_security": "164.312(e)(1)"
+              "hipaa_security": "164.312(e)(1)",
+              "dspt": "Standard 9"
             }
           },
           {
@@ -371,8 +372,8 @@
             "severity": "critical",
             "mappings": {
               "iso27001": "A.8.22",
-              "dspt": "Assertion 9.5",
-              "hipaa_security": "164.312(e)(1)"
+              "hipaa_security": "164.312(e)(1)",
+              "dspt": "Standard 9"
             }
           },
           {
@@ -388,8 +389,8 @@
             "severity": "critical",
             "mappings": {
               "iso27001": "A.6.7, A.8.5",
-              "dspt": "Assertion 9.5",
-              "cyber_essentials": "Firewalls"
+              "cyber_essentials": "Firewalls",
+              "dspt": "Standard 9"
             }
           },
           {
@@ -405,7 +406,8 @@
             "mappings": {
               "iso27001": "A.8.24",
               "uk_gdpr": "Art. 32(1)(a)",
-              "hipaa_security": "164.312(e)(2)(ii)"
+              "hipaa_security": "164.312(e)(2)(ii)",
+              "dspt": "Standard 9"
             }
           }
         ]
@@ -427,8 +429,8 @@
             "severity": "critical",
             "mappings": {
               "iso27001": "A.8.24, A.7.10",
-              "dspt": "Assertion 4.4",
-              "hipaa_security": "164.312(a)(2)(iv)"
+              "hipaa_security": "164.312(a)(2)(iv)",
+              "dspt": "Standard 9"
             }
           },
           {
@@ -443,8 +445,8 @@
             "severity": "critical",
             "mappings": {
               "iso27001": "A.8.7",
-              "dspt": "Assertion 9.3",
-              "cyber_essentials": "Malware Protection"
+              "cyber_essentials": "Malware Protection",
+              "dspt": "Standard 6"
             }
           },
           {
@@ -460,8 +462,8 @@
             "severity": "high",
             "mappings": {
               "iso27001": "A.8.1",
-              "dspt": "Assertion 4.4",
-              "hipaa_security": "164.310(d)(1)"
+              "hipaa_security": "164.310(d)(1)",
+              "dspt": "Standard 9"
             }
           },
           {
@@ -477,8 +479,8 @@
             "severity": "critical",
             "mappings": {
               "iso27001": "A.8.9, A.5.9",
-              "dspt": "Assertion 6.3",
-              "hipaa_security": "164.310(c)"
+              "hipaa_security": "164.310(c)",
+              "dspt": "Standard 8"
             }
           },
           {
@@ -494,7 +496,7 @@
             "severity": "medium",
             "mappings": {
               "iso27001": "A.7.10",
-              "dspt": "Assertion 4.4"
+              "dspt": "Standard 9"
             }
           }
         ]
@@ -517,8 +519,8 @@
             "severity": "high",
             "mappings": {
               "iso27001": "A.8.8",
-              "dspt": "Assertion 9.4",
-              "hipaa_security": "164.308(a)(1)(ii)(A)"
+              "hipaa_security": "164.308(a)(1)(ii)(A)",
+              "dspt": "Standard 9"
             }
           },
           {
@@ -534,8 +536,8 @@
             "severity": "critical",
             "mappings": {
               "iso27001": "A.8.8",
-              "dspt": "Assertion 9.4",
-              "cyber_essentials": "Security Update Management"
+              "cyber_essentials": "Security Update Management",
+              "dspt": "Standard 8"
             }
           },
           {
@@ -551,8 +553,8 @@
             "severity": "critical",
             "mappings": {
               "iso27001": "A.8.8",
-              "dspt": "Assertion 6.2",
-              "cyber_essentials": "Security Update Management"
+              "cyber_essentials": "Security Update Management",
+              "dspt": "Standard 8"
             }
           },
           {
@@ -568,7 +570,8 @@
             "mappings": {
               "iso27001": "A.8.9",
               "cyber_essentials": "Secure Configuration",
-              "hipaa_security": "164.308(a)(1)"
+              "hipaa_security": "164.308(a)(1)",
+              "dspt": "Standard 9"
             }
           }
         ]
@@ -591,7 +594,6 @@
             "severity": "high",
             "mappings": {
               "iso27001": "A.8.32",
-              "dspt": "Assertion 7.3",
               "hipaa_security": "164.308(a)(8)"
             }
           },
@@ -660,8 +662,8 @@
             "severity": "high",
             "mappings": {
               "iso27001": "A.8.15, A.8.16",
-              "dspt": "Assertion 9.6",
-              "hipaa_security": "164.312(b)"
+              "hipaa_security": "164.312(b)",
+              "dspt": "Standard 4"
             }
           },
           {
@@ -677,9 +679,9 @@
             "severity": "critical",
             "mappings": {
               "iso27001": "A.8.15",
-              "dspt": "Assertion 4.5",
               "uk_gdpr": "Art. 5(1)(f)",
-              "hipaa_security": "164.308(a)(1)(ii)(D)"
+              "hipaa_security": "164.308(a)(1)(ii)(D)",
+              "dspt": "Standard 4"
             }
           },
           {
@@ -695,7 +697,7 @@
             "severity": "high",
             "mappings": {
               "iso27001": "A.8.16",
-              "dspt": "Assertion 9.6"
+              "dspt": "Standard 6"
             }
           },
           {
@@ -732,8 +734,8 @@
             "severity": "critical",
             "mappings": {
               "iso27001": "A.8.13",
-              "dspt": "Assertion 7.2",
-              "hipaa_security": "164.308(a)(7)(ii)(A)"
+              "hipaa_security": "164.308(a)(7)(ii)(A)",
+              "dspt": "Standard 7"
             }
           },
           {
@@ -749,8 +751,8 @@
             "severity": "critical",
             "mappings": {
               "iso27001": "A.8.13, A.5.30",
-              "dspt": "Assertion 7.2",
-              "hipaa_security": "164.308(a)(7)(ii)(D)"
+              "hipaa_security": "164.308(a)(7)(ii)(D)",
+              "dspt": "Standard 7"
             }
           },
           {
@@ -766,7 +768,7 @@
             "severity": "high",
             "mappings": {
               "iso27001": "A.5.29, A.5.30",
-              "dspt": "Assertion 7.1"
+              "dspt": "Standard 7"
             }
           },
           {
@@ -782,7 +784,7 @@
             "severity": "medium",
             "mappings": {
               "iso27001": "A.7.11, A.8.14",
-              "dspt": "Assertion 7.1"
+              "dspt": "Standard 7"
             }
           }
         ]
@@ -804,8 +806,8 @@
             "severity": "high",
             "mappings": {
               "iso27001": "A.5.19, A.5.20",
-              "dspt": "Assertion 1.5",
-              "uk_gdpr": "Art. 28"
+              "uk_gdpr": "Art. 28",
+              "dspt": "Standard 10"
             }
           },
           {
@@ -821,8 +823,8 @@
             "severity": "high",
             "mappings": {
               "iso27001": "A.5.19, A.5.22",
-              "dspt": "Assertion 1.5",
-              "hipaa_security": "164.308(b)(1)"
+              "hipaa_security": "164.308(b)(1)",
+              "dspt": "Standard 10"
             }
           },
           {
@@ -838,7 +840,7 @@
             "severity": "critical",
             "mappings": {
               "iso27001": "A.5.21, A.8.5",
-              "dspt": "Assertion 4.5"
+              "dspt": "Standard 4, 10"
             }
           },
           {
@@ -854,7 +856,8 @@
             "severity": "medium",
             "mappings": {
               "iso27001": "A.5.20",
-              "uk_gdpr": "Art. 28(3)(g)"
+              "uk_gdpr": "Art. 28(3)(g)",
+              "dspt": "Standard 10"
             }
           }
         ]
@@ -877,8 +880,8 @@
             "severity": "high",
             "mappings": {
               "iso27001": "A.5.24, A.5.26",
-              "dspt": "Assertion 8.1",
-              "hipaa_security": "164.308(a)(6)"
+              "hipaa_security": "164.308(a)(6)",
+              "dspt": "Standard 6"
             }
           },
           {
@@ -893,9 +896,9 @@
             ],
             "severity": "critical",
             "mappings": {
-              "dspt": "Assertion 6.1",
               "uk_gdpr": "Art. 33, Art. 34",
-              "hipaa_security": "164.400-414"
+              "hipaa_security": "164.400-414 (Breach Notification Rule)",
+              "dspt": "Standard 6"
             }
           },
           {
@@ -911,7 +914,7 @@
             "severity": "medium",
             "mappings": {
               "iso27001": "A.5.25, A.5.27",
-              "dspt": "Assertion 6.1"
+              "dspt": "Standard 5, 6"
             }
           },
           {
@@ -949,8 +952,8 @@
             "severity": "high",
             "mappings": {
               "iso27001": "A.7.1, A.7.2",
-              "dspt": "Assertion 4.5",
-              "hipaa_security": "164.310(a)(1)"
+              "hipaa_security": "164.310(a)(1)",
+              "dspt": "Standard 1"
             }
           },
           {
@@ -965,8 +968,8 @@
             "severity": "medium",
             "mappings": {
               "iso27001": "A.7.7",
-              "dspt": "Assertion 4.4",
-              "hipaa_security": "164.310(b)"
+              "hipaa_security": "164.310(b)",
+              "dspt": "Standard 1"
             }
           },
           {
@@ -982,8 +985,8 @@
             "severity": "high",
             "mappings": {
               "iso27001": "A.7.14, A.8.10",
-              "dspt": "Assertion 4.4",
-              "hipaa_security": "164.310(d)(2)(i)"
+              "hipaa_security": "164.310(d)(2)(i)",
+              "dspt": "Standard 1"
             }
           },
           {
@@ -1022,8 +1025,8 @@
             "severity": "high",
             "mappings": {
               "iso27001": "A.6.3",
-              "dspt": "Assertion 3.1",
-              "hipaa_security": "164.308(a)(5)"
+              "hipaa_security": "164.308(a)(5)",
+              "dspt": "Standard 3"
             }
           },
           {
@@ -1039,8 +1042,8 @@
             "severity": "high",
             "mappings": {
               "iso27001": "A.6.1",
-              "dspt": "Assertion 2.2",
-              "hipaa_security": "164.308(a)(3)(ii)(B)"
+              "hipaa_security": "164.308(a)(3)(ii)(B)",
+              "dspt": "Standard 2"
             }
           },
           {
@@ -1056,7 +1059,7 @@
             "severity": "medium",
             "mappings": {
               "iso27001": "A.6.3",
-              "dspt": "Assertion 3.1"
+              "dspt": "Standard 3"
             }
           },
           {
@@ -1072,16 +1075,16 @@
             "severity": "low",
             "mappings": {
               "iso27001": "A.6.2, A.6.4",
-              "dspt": "Assertion 2.1"
+              "dspt": "Standard 2"
             }
           }
         ]
       }
     ]
   },
-  "audit_ref": "ITA-202607-FCAA",
-  "opened_on": "2026-07-28",
-  "report_date": "2026-07-28",
+  "audit_ref": "ITA-202612-5DB2",
+  "opened_on": "2026-12-19",
+  "report_date": "2026-12-19",
   "scope_notes": "Fieldwork covered central IT infrastructure, the electronic health record, PACS, the practice management system and supporting cloud services. Clinical practice, medical device efficacy and financial controls were outside scope. Forensic readiness testing (IRM-04) was deferred at management request and will be covered in the next cycle; this constitutes a scope limitation.",
   "notice": "WORKED EXAMPLE \u2014 NOT A REAL AUDIT. Northgate Health Group is a fictional organisation and every finding below is illustrative. This report was generated by the open-source healthcare IT audit tool at github.com/ajaytony1411-ajse/healthcare-it-audit-tool--10 to demonstrate its output. It contains no real patient data and describes no real organisation's security posture.",
   "watermark": "WORKED EXAMPLE \u00b7 AJAY TONY",
@@ -1089,47 +1092,50 @@
     "ISG-01": {
       "check_id": "ISG-01",
       "status": "compliant",
-      "observation": "Control tested and found to be operating effectively; no exceptions identified in the sample.",
+      "observation": "No exceptions in this example. Item level results are not included for controls that passed.",
       "evidence_ref": "WP-ISG-01",
-      "sample_size": "",
+      "sample_size": "As set out in the test procedure",
       "severity_override": "",
       "root_cause": "",
       "risk_statement": "",
       "corrective_action": "",
       "action_owner": "",
       "due_date": "",
+      "due_date_reason": "",
       "management_response": "",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "ISG-02": {
       "check_id": "ISG-02",
       "status": "compliant",
-      "observation": "Control tested and found to be operating effectively; no exceptions identified in the sample.",
+      "observation": "No exceptions in this example. Item level results are not included for controls that passed.",
       "evidence_ref": "WP-ISG-02",
-      "sample_size": "",
+      "sample_size": "As set out in the test procedure",
       "severity_override": "",
       "root_cause": "",
       "risk_statement": "",
       "corrective_action": "",
       "action_owner": "",
       "due_date": "",
+      "due_date_reason": "",
       "management_response": "",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "ISG-03": {
       "check_id": "ISG-03",
       "status": "compliant",
-      "observation": "Control tested and found to be operating effectively; no exceptions identified in the sample.",
+      "observation": "No exceptions in this example. Item level results are not included for controls that passed.",
       "evidence_ref": "WP-ISG-03",
-      "sample_size": "",
+      "sample_size": "As set out in the test procedure",
       "severity_override": "",
       "root_cause": "",
       "risk_statement": "",
       "corrective_action": "",
       "action_owner": "",
       "due_date": "",
+      "due_date_reason": "",
       "management_response": "",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "ISG-04": {
       "check_id": "ISG-04",
@@ -1142,24 +1148,26 @@
       "risk_statement": "Assets outside the register are outside patching, monitoring and backup scope, and cannot be protected or recovered.",
       "corrective_action": "Move the register to the endpoint management platform as the source of truth, with monthly automated reconciliation against discovery and exception reporting.",
       "action_owner": "IT Asset Manager",
-      "due_date": "2026-09-26",
+      "due_date": "2027-02-17",
+      "due_date_reason": "",
       "management_response": "Accepted, timescale agreed with management.",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "RSK-01": {
       "check_id": "RSK-01",
       "status": "compliant",
-      "observation": "Control tested and found to be operating effectively; no exceptions identified in the sample.",
+      "observation": "No exceptions in this example. Item level results are not included for controls that passed.",
       "evidence_ref": "WP-RSK-01",
-      "sample_size": "",
+      "sample_size": "As set out in the test procedure",
       "severity_override": "",
       "root_cause": "",
       "risk_statement": "",
       "corrective_action": "",
       "action_owner": "",
       "due_date": "",
+      "due_date_reason": "",
       "management_response": "",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "RSK-02": {
       "check_id": "RSK-02",
@@ -1172,39 +1180,42 @@
       "risk_statement": "Deploying high-risk processing without a prior DPIA is a direct breach of UK GDPR Art. 35 and removes the opportunity to design in mitigations before go-live.",
       "corrective_action": "Make DPIA completion and DPO sign-off a mandatory stage gate in the project and procurement lifecycle, with the CAB unable to approve go-live without it.",
       "action_owner": "Data Protection Officer",
-      "due_date": "2026-09-26",
+      "due_date": "2027-02-17",
+      "due_date_reason": "The stage gate needs a procurement change. No go-live is approved meanwhile.",
       "management_response": "Accepted, timescale agreed with management.",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "RSK-03": {
       "check_id": "RSK-03",
       "status": "compliant",
-      "observation": "Control tested and found to be operating effectively; no exceptions identified in the sample.",
+      "observation": "No exceptions in this example. Item level results are not included for controls that passed.",
       "evidence_ref": "WP-RSK-03",
-      "sample_size": "",
+      "sample_size": "As set out in the test procedure",
       "severity_override": "",
       "root_cause": "",
       "risk_statement": "",
       "corrective_action": "",
       "action_owner": "",
       "due_date": "",
+      "due_date_reason": "",
       "management_response": "",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "RSK-04": {
       "check_id": "RSK-04",
-      "status": "not_applicable",
-      "observation": "The organisation is an independent provider and is not required to submit the DSPT; the equivalent assurance is provided through ISO 27001 certification, which was verified as current. Cyber Essentials Plus and ICO registration were confirmed in date.",
+      "status": "compliant",
+      "observation": "ISO 27001 and Cyber Essentials Plus certificates and the ICO registration were in date. The organisation is privately funded with no NHS contract, so no DSPT submission is required.",
       "evidence_ref": "WP-RSK-04",
-      "sample_size": "",
+      "sample_size": "As set out in the test procedure",
       "severity_override": "",
       "root_cause": "",
       "risk_statement": "",
       "corrective_action": "",
       "action_owner": "",
       "due_date": "",
+      "due_date_reason": "",
       "management_response": "",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "IAM-01": {
       "check_id": "IAM-01",
@@ -1214,12 +1225,13 @@
       "sample_size": "20 of 143 leavers",
       "severity_override": "",
       "root_cause": "Leaver notification is a manual email from HR to the service desk with no ticket raised, no SLA and no reconciliation between HR records and Active Directory.",
-      "risk_statement": "Active credentials held by former staff allow unauthorised access to special category health data. Post-termination logons already evidenced constitute a reportable personal data breach exposure under UK GDPR Art. 33.",
+      "risk_statement": "Active credentials held by former staff allow unauthorised access to special category health data. The two logons after leaving may be personal data breaches and have to be assessed against the 72 hour reporting duty in UK GDPR Art. 33.",
       "corrective_action": "Automate leaver de-provisioning from the HR system to Active Directory. As an interim control, implement a monthly reconciliation of the HR leaver report against enabled accounts, with exceptions reported to the IG committee. Investigate the two post-termination logons as potential incidents.",
       "action_owner": "Head of IT Operations / HR Director",
-      "due_date": "2026-08-04",
+      "due_date": "2026-12-26",
+      "due_date_reason": "",
       "management_response": "Accepted.",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "IAM-02": {
       "check_id": "IAM-02",
@@ -1232,84 +1244,90 @@
       "risk_statement": "Excessive and unattributable administrative access increases the blast radius of a compromised credential and prevents attribution during investigation.",
       "corrective_action": "Reduce privileged accounts to named individuals with a documented justification, disable dormant accounts, and place remaining service accounts under managed vault credentials. Reinstate quarterly review with a named deputy reviewer.",
       "action_owner": "Infrastructure Manager",
-      "due_date": "2026-08-27",
+      "due_date": "2027-01-18",
+      "due_date_reason": "",
       "management_response": "Accepted, timescale agreed with management.",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "IAM-03": {
       "check_id": "IAM-03",
       "status": "compliant",
-      "observation": "Control tested and found to be operating effectively; no exceptions identified in the sample.",
+      "observation": "No exceptions in this example. Item level results are not included for controls that passed.",
       "evidence_ref": "WP-IAM-03",
-      "sample_size": "",
+      "sample_size": "As set out in the test procedure",
       "severity_override": "",
       "root_cause": "",
       "risk_statement": "",
       "corrective_action": "",
       "action_owner": "",
       "due_date": "",
+      "due_date_reason": "",
       "management_response": "",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "IAM-04": {
       "check_id": "IAM-04",
       "status": "compliant",
-      "observation": "Control tested and found to be operating effectively; no exceptions identified in the sample.",
+      "observation": "No exceptions in this example. Item level results are not included for controls that passed.",
       "evidence_ref": "WP-IAM-04",
-      "sample_size": "",
+      "sample_size": "As set out in the test procedure",
       "severity_override": "",
       "root_cause": "",
       "risk_statement": "",
       "corrective_action": "",
       "action_owner": "",
       "due_date": "",
+      "due_date_reason": "",
       "management_response": "",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "IAM-05": {
       "check_id": "IAM-05",
       "status": "compliant",
-      "observation": "Control tested and found to be operating effectively; no exceptions identified in the sample.",
+      "observation": "No exceptions in this example. Item level results are not included for controls that passed.",
       "evidence_ref": "WP-IAM-05",
-      "sample_size": "",
+      "sample_size": "As set out in the test procedure",
       "severity_override": "",
       "root_cause": "",
       "risk_statement": "",
       "corrective_action": "",
       "action_owner": "",
       "due_date": "",
+      "due_date_reason": "",
       "management_response": "",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "DPR-01": {
       "check_id": "DPR-01",
       "status": "compliant",
-      "observation": "Control tested and found to be operating effectively; no exceptions identified in the sample.",
+      "observation": "No exceptions in this example. Item level results are not included for controls that passed.",
       "evidence_ref": "WP-DPR-01",
-      "sample_size": "",
+      "sample_size": "As set out in the test procedure",
       "severity_override": "",
       "root_cause": "",
       "risk_statement": "",
       "corrective_action": "",
       "action_owner": "",
       "due_date": "",
+      "due_date_reason": "",
       "management_response": "",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "DPR-02": {
       "check_id": "DPR-02",
       "status": "compliant",
-      "observation": "Control tested and found to be operating effectively; no exceptions identified in the sample.",
+      "observation": "No exceptions in this example. Item level results are not included for controls that passed.",
       "evidence_ref": "WP-DPR-02",
-      "sample_size": "",
+      "sample_size": "As set out in the test procedure",
       "severity_override": "",
       "root_cause": "",
       "risk_statement": "",
       "corrective_action": "",
       "action_owner": "",
       "due_date": "",
+      "due_date_reason": "",
       "management_response": "",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "DPR-03": {
       "check_id": "DPR-03",
@@ -1322,39 +1340,42 @@
       "risk_statement": "Late responses without a notified extension breach UK GDPR Art. 12(3) and are a common trigger for ICO complaints.",
       "corrective_action": "Introduce automated escalation at day 21, cross-train a second officer, and report open SAR aging to the IG committee monthly.",
       "action_owner": "Head of Information Governance",
-      "due_date": "2026-09-26",
+      "due_date": "2027-02-17",
+      "due_date_reason": "",
       "management_response": "Accepted, timescale agreed with management.",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "DPR-04": {
       "check_id": "DPR-04",
       "status": "compliant",
-      "observation": "Control tested and found to be operating effectively; no exceptions identified in the sample.",
+      "observation": "No exceptions in this example. Item level results are not included for controls that passed.",
       "evidence_ref": "WP-DPR-04",
-      "sample_size": "",
+      "sample_size": "As set out in the test procedure",
       "severity_override": "",
       "root_cause": "",
       "risk_statement": "",
       "corrective_action": "",
       "action_owner": "",
       "due_date": "",
+      "due_date_reason": "",
       "management_response": "",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "NET-01": {
       "check_id": "NET-01",
       "status": "compliant",
-      "observation": "Control tested and found to be operating effectively; no exceptions identified in the sample.",
+      "observation": "No exceptions in this example. Item level results are not included for controls that passed.",
       "evidence_ref": "WP-NET-01",
-      "sample_size": "",
+      "sample_size": "As set out in the test procedure",
       "severity_override": "",
       "root_cause": "",
       "risk_statement": "",
       "corrective_action": "",
       "action_owner": "",
       "due_date": "",
+      "due_date_reason": "",
       "management_response": "",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "NET-02": {
       "check_id": "NET-02",
@@ -1367,84 +1388,90 @@
       "risk_statement": "Lateral movement from a compromised corporate endpoint to connected medical devices could affect device availability and, in some device classes, patient safety.",
       "corrective_action": "Apply default-deny inter-VLAN policy with explicit allow rules for clinically required flows. Re-test segmentation after change and at least annually. Refresh the network diagram and place it under change control.",
       "action_owner": "Network Manager",
-      "due_date": "2026-08-27",
+      "due_date": "2027-01-18",
+      "due_date_reason": "",
       "management_response": "Accepted, timescale agreed with management.",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "NET-03": {
       "check_id": "NET-03",
       "status": "compliant",
-      "observation": "Control tested and found to be operating effectively; no exceptions identified in the sample.",
+      "observation": "No exceptions in this example. Item level results are not included for controls that passed.",
       "evidence_ref": "WP-NET-03",
-      "sample_size": "",
+      "sample_size": "As set out in the test procedure",
       "severity_override": "",
       "root_cause": "",
       "risk_statement": "",
       "corrective_action": "",
       "action_owner": "",
       "due_date": "",
+      "due_date_reason": "",
       "management_response": "",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "NET-04": {
       "check_id": "NET-04",
       "status": "compliant",
-      "observation": "Control tested and found to be operating effectively; no exceptions identified in the sample.",
+      "observation": "No exceptions in this example. Item level results are not included for controls that passed.",
       "evidence_ref": "WP-NET-04",
-      "sample_size": "",
+      "sample_size": "As set out in the test procedure",
       "severity_override": "",
       "root_cause": "",
       "risk_statement": "",
       "corrective_action": "",
       "action_owner": "",
       "due_date": "",
+      "due_date_reason": "",
       "management_response": "",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "END-01": {
       "check_id": "END-01",
       "status": "compliant",
-      "observation": "Control tested and found to be operating effectively; no exceptions identified in the sample.",
+      "observation": "No exceptions in this example. Item level results are not included for controls that passed.",
       "evidence_ref": "WP-END-01",
-      "sample_size": "",
+      "sample_size": "As set out in the test procedure",
       "severity_override": "",
       "root_cause": "",
       "risk_statement": "",
       "corrective_action": "",
       "action_owner": "",
       "due_date": "",
+      "due_date_reason": "",
       "management_response": "",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "END-02": {
       "check_id": "END-02",
       "status": "compliant",
-      "observation": "Control tested and found to be operating effectively; no exceptions identified in the sample.",
+      "observation": "No exceptions in this example. Item level results are not included for controls that passed.",
       "evidence_ref": "WP-END-02",
-      "sample_size": "",
+      "sample_size": "As set out in the test procedure",
       "severity_override": "",
       "root_cause": "",
       "risk_statement": "",
       "corrective_action": "",
       "action_owner": "",
       "due_date": "",
+      "due_date_reason": "",
       "management_response": "",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "END-03": {
       "check_id": "END-03",
       "status": "compliant",
-      "observation": "Control tested and found to be operating effectively; no exceptions identified in the sample.",
+      "observation": "No exceptions in this example. Item level results are not included for controls that passed.",
       "evidence_ref": "WP-END-03",
-      "sample_size": "",
+      "sample_size": "As set out in the test procedure",
       "severity_override": "",
       "root_cause": "",
       "risk_statement": "",
       "corrective_action": "",
       "action_owner": "",
       "due_date": "",
+      "due_date_reason": "",
       "management_response": "",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "END-04": {
       "check_id": "END-04",
@@ -1457,39 +1484,42 @@
       "risk_statement": "Unmanaged connected devices with default credentials provide a persistent foothold on the clinical network and, for some device classes, present a patient safety risk.",
       "corrective_action": "Include IT security sign-off as a mandatory step in medical device procurement. Reconcile the inventory to discovery quarterly. Change default credentials on the devices identified and obtain manufacturer patch positions for unsupported devices.",
       "action_owner": "Head of Medical Physics / IT Security Manager",
-      "due_date": "2026-09-26",
+      "due_date": "2027-02-17",
+      "due_date_reason": "Depends on manufacturers. Default credentials are changed within 7 days.",
       "management_response": "Accepted, timescale agreed with management.",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "END-05": {
       "check_id": "END-05",
       "status": "compliant",
-      "observation": "Control tested and found to be operating effectively; no exceptions identified in the sample.",
+      "observation": "No exceptions in this example. Item level results are not included for controls that passed.",
       "evidence_ref": "WP-END-05",
-      "sample_size": "",
+      "sample_size": "As set out in the test procedure",
       "severity_override": "",
       "root_cause": "",
       "risk_statement": "",
       "corrective_action": "",
       "action_owner": "",
       "due_date": "",
+      "due_date_reason": "",
       "management_response": "",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "VUL-01": {
       "check_id": "VUL-01",
       "status": "compliant",
-      "observation": "Control tested and found to be operating effectively; no exceptions identified in the sample.",
+      "observation": "No exceptions in this example. Item level results are not included for controls that passed.",
       "evidence_ref": "WP-VUL-01",
-      "sample_size": "",
+      "sample_size": "As set out in the test procedure",
       "severity_override": "",
       "root_cause": "",
       "risk_statement": "",
       "corrective_action": "",
       "action_owner": "",
       "due_date": "",
+      "due_date_reason": "",
       "management_response": "",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "VUL-02": {
       "check_id": "VUL-02",
@@ -1502,9 +1532,10 @@
       "risk_statement": "Exploitation of known vulnerabilities on internet-facing infrastructure is the most common initial access vector in healthcare ransomware incidents. Failure also breaches Cyber Essentials certification conditions.",
       "corrective_action": "Define and approve an emergency patching procedure for actively exploited vulnerabilities with a 72-hour target. Remediate the three internet-facing systems immediately. Report SLA compliance monthly to the IG committee.",
       "action_owner": "Head of IT Operations",
-      "due_date": "2026-08-04",
+      "due_date": "2026-12-26",
+      "due_date_reason": "",
       "management_response": "Accepted.",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "VUL-03": {
       "check_id": "VUL-03",
@@ -1517,54 +1548,58 @@
       "risk_statement": "Unsupported platforms receive no security updates and cannot be brought into a defensible position. Compromise of the PACS gateway would disrupt diagnostic imaging and expose patient images.",
       "corrective_action": "Produce a dated decommissioning plan for all end-of-life hosts. Where migration cannot complete within 90 days, isolate the hosts to a restricted VLAN with explicit allow rules and obtain formal risk acceptance from the SIRO.",
       "action_owner": "IT Director",
-      "due_date": "2026-08-27",
+      "due_date": "2027-01-18",
+      "due_date_reason": "Hosts cannot be replaced in 7 days. Network isolation is the interim control.",
       "management_response": "Accepted.",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "VUL-04": {
       "check_id": "VUL-04",
       "status": "compliant",
-      "observation": "Control tested and found to be operating effectively; no exceptions identified in the sample.",
+      "observation": "No exceptions in this example. Item level results are not included for controls that passed.",
       "evidence_ref": "WP-VUL-04",
-      "sample_size": "",
+      "sample_size": "As set out in the test procedure",
       "severity_override": "",
       "root_cause": "",
       "risk_statement": "",
       "corrective_action": "",
       "action_owner": "",
       "due_date": "",
+      "due_date_reason": "",
       "management_response": "",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "CHG-01": {
       "check_id": "CHG-01",
       "status": "compliant",
-      "observation": "Control tested and found to be operating effectively; no exceptions identified in the sample.",
+      "observation": "No exceptions in this example. Item level results are not included for controls that passed.",
       "evidence_ref": "WP-CHG-01",
-      "sample_size": "",
+      "sample_size": "As set out in the test procedure",
       "severity_override": "",
       "root_cause": "",
       "risk_statement": "",
       "corrective_action": "",
       "action_owner": "",
       "due_date": "",
+      "due_date_reason": "",
       "management_response": "",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "CHG-02": {
       "check_id": "CHG-02",
       "status": "compliant",
-      "observation": "Control tested and found to be operating effectively; no exceptions identified in the sample.",
+      "observation": "No exceptions in this example. Item level results are not included for controls that passed.",
       "evidence_ref": "WP-CHG-02",
-      "sample_size": "",
+      "sample_size": "As set out in the test procedure",
       "severity_override": "",
       "root_cause": "",
       "risk_statement": "",
       "corrective_action": "",
       "action_owner": "",
       "due_date": "",
+      "due_date_reason": "",
       "management_response": "",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "CHG-03": {
       "check_id": "CHG-03",
@@ -1577,39 +1612,42 @@
       "risk_statement": "Patient data is processed in an environment with weaker access control and no clinical justification, contrary to the purpose limitation and security principles. A compromise of UAT would be a reportable breach of the full patient record.",
       "corrective_action": "Implement pseudonymisation on refresh to non-production, or restrict UAT access to the same population as production pending that capability. Document and approve the process through the DPO.",
       "action_owner": "EHR System Owner / DPO",
-      "due_date": "2026-08-04",
+      "due_date": "2026-12-26",
+      "due_date_reason": "",
       "management_response": "Accepted.",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "CHG-04": {
       "check_id": "CHG-04",
       "status": "compliant",
-      "observation": "Control tested and found to be operating effectively; no exceptions identified in the sample.",
+      "observation": "No exceptions in this example. Item level results are not included for controls that passed.",
       "evidence_ref": "WP-CHG-04",
-      "sample_size": "",
+      "sample_size": "As set out in the test procedure",
       "severity_override": "",
       "root_cause": "",
       "risk_statement": "",
       "corrective_action": "",
       "action_owner": "",
       "due_date": "",
+      "due_date_reason": "",
       "management_response": "",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "LOG-01": {
       "check_id": "LOG-01",
       "status": "compliant",
-      "observation": "Control tested and found to be operating effectively; no exceptions identified in the sample.",
+      "observation": "No exceptions in this example. Item level results are not included for controls that passed.",
       "evidence_ref": "WP-LOG-01",
-      "sample_size": "",
+      "sample_size": "As set out in the test procedure",
       "severity_override": "",
       "root_cause": "",
       "risk_statement": "",
       "corrective_action": "",
       "action_owner": "",
       "due_date": "",
+      "due_date_reason": "",
       "management_response": "",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "LOG-02": {
       "check_id": "LOG-02",
@@ -1622,24 +1660,26 @@
       "risk_statement": "Inappropriate access to patient records goes undetected. This is a recurring theme in ICO enforcement against healthcare providers and undermines the confidentiality obligation under UK GDPR Art. 5(1)(f).",
       "corrective_action": "Assign ownership of clinical audit review to the IG team. Implement monthly proactive audit covering self, same-surname and VIP access, with exceptions investigated under the disciplinary process. Review the 3 instances identified during fieldwork.",
       "action_owner": "Head of Information Governance",
-      "due_date": "2026-08-27",
+      "due_date": "2027-01-18",
+      "due_date_reason": "Audit queries have to be built. The 3 known cases are reviewed within 7 days.",
       "management_response": "Accepted.",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "LOG-03": {
       "check_id": "LOG-03",
       "status": "compliant",
-      "observation": "Control tested and found to be operating effectively; no exceptions identified in the sample.",
+      "observation": "No exceptions in this example. Item level results are not included for controls that passed.",
       "evidence_ref": "WP-LOG-03",
-      "sample_size": "",
+      "sample_size": "As set out in the test procedure",
       "severity_override": "",
       "root_cause": "",
       "risk_statement": "",
       "corrective_action": "",
       "action_owner": "",
       "due_date": "",
+      "due_date_reason": "",
       "management_response": "",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "LOG-04": {
       "check_id": "LOG-04",
@@ -1652,24 +1692,26 @@
       "risk_statement": "Inconsistent timestamps complicate correlation of events across systems during investigation and can undermine evidential reliability.",
       "corrective_action": "Add NTP source to the network device build standard and correct the two appliances.",
       "action_owner": "Network Manager",
-      "due_date": "2026-10-26",
+      "due_date": "2027-03-19",
+      "due_date_reason": "",
       "management_response": "Accepted, timescale agreed with management.",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "BCP-01": {
       "check_id": "BCP-01",
       "status": "compliant",
-      "observation": "Control tested and found to be operating effectively; no exceptions identified in the sample.",
+      "observation": "No exceptions in this example. Item level results are not included for controls that passed.",
       "evidence_ref": "WP-BCP-01",
-      "sample_size": "",
+      "sample_size": "As set out in the test procedure",
       "severity_override": "",
       "root_cause": "",
       "risk_statement": "",
       "corrective_action": "",
       "action_owner": "",
       "due_date": "",
+      "due_date_reason": "",
       "management_response": "",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "BCP-02": {
       "check_id": "BCP-02",
@@ -1680,41 +1722,44 @@
       "severity_override": "",
       "root_cause": "Restore testing requires an isolated recovery environment that has not been funded.",
       "risk_statement": "In a ransomware scenario the organisation cannot demonstrate that clinical systems can be recovered within the stated RTO. Unvalidated backups are a recurring cause of extended clinical downtime.",
-      "corrective_action": "Perform a full restore test of the EHR and PACS to an isolated environment within 60 days, measure actual recovery time against RTO, and repeat at least annually. Report the result to the board.",
+      "corrective_action": "Within 7 days, confirm the last good EHR backup is readable and approve funding for an isolated recovery environment. Then perform a full restore test of the EHR and PACS, measure actual recovery time against RTO, and repeat at least annually. Report the result to the board.",
       "action_owner": "Infrastructure Manager",
-      "due_date": "2026-08-04",
+      "due_date": "2026-12-26",
+      "due_date_reason": "",
       "management_response": "Accepted.",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "BCP-03": {
       "check_id": "BCP-03",
       "status": "compliant",
-      "observation": "Control tested and found to be operating effectively; no exceptions identified in the sample.",
+      "observation": "No exceptions in this example. Item level results are not included for controls that passed.",
       "evidence_ref": "WP-BCP-03",
-      "sample_size": "",
+      "sample_size": "As set out in the test procedure",
       "severity_override": "",
       "root_cause": "",
       "risk_statement": "",
       "corrective_action": "",
       "action_owner": "",
       "due_date": "",
+      "due_date_reason": "",
       "management_response": "",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "BCP-04": {
       "check_id": "BCP-04",
       "status": "compliant",
-      "observation": "Control tested and found to be operating effectively; no exceptions identified in the sample.",
+      "observation": "No exceptions in this example. Item level results are not included for controls that passed.",
       "evidence_ref": "WP-BCP-04",
-      "sample_size": "",
+      "sample_size": "As set out in the test procedure",
       "severity_override": "",
       "root_cause": "",
       "risk_statement": "",
       "corrective_action": "",
       "action_owner": "",
       "due_date": "",
+      "due_date_reason": "",
       "management_response": "",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "TPR-01": {
       "check_id": "TPR-01",
@@ -1727,24 +1772,26 @@
       "risk_statement": "Without Art. 28 terms the organisation cannot demonstrate that processors are bound to appropriate security, sub-processor and breach notification obligations, and remains liable as controller.",
       "corrective_action": "Execute data processing agreements with both suppliers or cease the processing. Reassign ownership of the prior-year action and report closure to the audit committee.",
       "action_owner": "Head of Procurement / DPO",
-      "due_date": "2026-06-17",
+      "due_date": "2026-11-08",
+      "due_date_reason": "",
       "management_response": "Accepted, timescale agreed with management.",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "TPR-02": {
       "check_id": "TPR-02",
       "status": "compliant",
-      "observation": "Control tested and found to be operating effectively; no exceptions identified in the sample.",
+      "observation": "No exceptions in this example. Item level results are not included for controls that passed.",
       "evidence_ref": "WP-TPR-02",
-      "sample_size": "",
+      "sample_size": "As set out in the test procedure",
       "severity_override": "",
       "root_cause": "",
       "risk_statement": "",
       "corrective_action": "",
       "action_owner": "",
       "due_date": "",
+      "due_date_reason": "",
       "management_response": "",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "TPR-03": {
       "check_id": "TPR-03",
@@ -1757,24 +1804,26 @@
       "risk_statement": "Standing, unattributed supplier access is a well-documented initial access route in healthcare supply chain incidents and limits the ability to attribute activity.",
       "corrective_action": "Apply a supplier access standard: MFA mandatory, accounts disabled by default and enabled per approved session, maximum 12-month expiry, quarterly review by the contract owner.",
       "action_owner": "Head of IT Operations",
-      "due_date": "2026-08-27",
+      "due_date": "2027-01-18",
+      "due_date_reason": "",
       "management_response": "Accepted, timescale agreed with management.",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "TPR-04": {
       "check_id": "TPR-04",
       "status": "compliant",
-      "observation": "Control tested and found to be operating effectively; no exceptions identified in the sample.",
+      "observation": "No exceptions in this example. Item level results are not included for controls that passed.",
       "evidence_ref": "WP-TPR-04",
-      "sample_size": "",
+      "sample_size": "As set out in the test procedure",
       "severity_override": "",
       "root_cause": "",
       "risk_statement": "",
       "corrective_action": "",
       "action_owner": "",
       "due_date": "",
+      "due_date_reason": "",
       "management_response": "",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "IRM-01": {
       "check_id": "IRM-01",
@@ -1787,39 +1836,42 @@
       "risk_statement": "An untested plan and unclosed lessons reduce the effectiveness of response at the point of a real incident, extending clinical downtime.",
       "corrective_action": "Run a ransomware tabletop covering clinical downtime and board communications within 90 days, involving clinical leadership. Close the four outstanding actions and schedule exercising annually in the assurance calendar.",
       "action_owner": "IT Security Manager",
-      "due_date": "2026-09-26",
+      "due_date": "2027-02-17",
+      "due_date_reason": "",
       "management_response": "Accepted, timescale agreed with management.",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "IRM-02": {
       "check_id": "IRM-02",
       "status": "compliant",
-      "observation": "Control tested and found to be operating effectively; no exceptions identified in the sample.",
+      "observation": "No exceptions in this example. Item level results are not included for controls that passed.",
       "evidence_ref": "WP-IRM-02",
-      "sample_size": "",
+      "sample_size": "As set out in the test procedure",
       "severity_override": "",
       "root_cause": "",
       "risk_statement": "",
       "corrective_action": "",
       "action_owner": "",
       "due_date": "",
+      "due_date_reason": "",
       "management_response": "",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "IRM-03": {
       "check_id": "IRM-03",
       "status": "compliant",
-      "observation": "Control tested and found to be operating effectively; no exceptions identified in the sample.",
+      "observation": "No exceptions in this example. Item level results are not included for controls that passed.",
       "evidence_ref": "WP-IRM-03",
-      "sample_size": "",
+      "sample_size": "As set out in the test procedure",
       "severity_override": "",
       "root_cause": "",
       "risk_statement": "",
       "corrective_action": "",
       "action_owner": "",
       "due_date": "",
+      "due_date_reason": "",
       "management_response": "",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "IRM-04": {
       "check_id": "IRM-04",
@@ -1833,6 +1885,7 @@
       "corrective_action": "",
       "action_owner": "",
       "due_date": "",
+      "due_date_reason": "",
       "management_response": "",
       "tested_on": ""
     },
@@ -1847,114 +1900,122 @@
       "risk_statement": "Unauthorised physical access to network infrastructure bypasses logical controls entirely and would not be detected.",
       "corrective_action": "Remove the 5 invalid holders immediately. Bring comms room access into the six-monthly access review cycle and the leaver checklist.",
       "action_owner": "Facilities Manager / Infrastructure Manager",
-      "due_date": "2026-08-27",
+      "due_date": "2027-01-18",
+      "due_date_reason": "",
       "management_response": "Accepted, timescale agreed with management.",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "PHY-02": {
       "check_id": "PHY-02",
       "status": "compliant",
-      "observation": "Control tested and found to be operating effectively; no exceptions identified in the sample.",
+      "observation": "No exceptions in this example. Item level results are not included for controls that passed.",
       "evidence_ref": "WP-PHY-02",
-      "sample_size": "",
+      "sample_size": "As set out in the test procedure",
       "severity_override": "",
       "root_cause": "",
       "risk_statement": "",
       "corrective_action": "",
       "action_owner": "",
       "due_date": "",
+      "due_date_reason": "",
       "management_response": "",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "PHY-03": {
       "check_id": "PHY-03",
       "status": "compliant",
-      "observation": "Control tested and found to be operating effectively; no exceptions identified in the sample.",
+      "observation": "No exceptions in this example. Item level results are not included for controls that passed.",
       "evidence_ref": "WP-PHY-03",
-      "sample_size": "",
+      "sample_size": "As set out in the test procedure",
       "severity_override": "",
       "root_cause": "",
       "risk_statement": "",
       "corrective_action": "",
       "action_owner": "",
       "due_date": "",
+      "due_date_reason": "",
       "management_response": "",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "PHY-04": {
       "check_id": "PHY-04",
       "status": "compliant",
-      "observation": "Control tested and found to be operating effectively; no exceptions identified in the sample.",
+      "observation": "No exceptions in this example. Item level results are not included for controls that passed.",
       "evidence_ref": "WP-PHY-04",
-      "sample_size": "",
+      "sample_size": "As set out in the test procedure",
       "severity_override": "",
       "root_cause": "",
       "risk_statement": "",
       "corrective_action": "",
       "action_owner": "",
       "due_date": "",
+      "due_date_reason": "",
       "management_response": "",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "AWR-01": {
       "check_id": "AWR-01",
       "status": "partial",
-      "observation": "Annual data security training completion was 87% against the 95% DSPT threshold. Completion among medical staff was 71% and among board members 60%. Non-completion is not escalated to line managers.",
+      "observation": "Annual data security training completion was 87% against the organisation's 95% target. Completion among medical staff was 71% and among board members 60%. Non-completion is not escalated to line managers.",
       "evidence_ref": "WP-AWR-01",
       "sample_size": "LMS report, 1,240 staff",
       "severity_override": "",
       "root_cause": "Training is assigned via the LMS but completion is not linked to appraisal or to system access, and no escalation route exists.",
-      "risk_statement": "The organisation does not meet the DSPT training standard, which affects the toolkit submission. Untrained staff are materially more likely to fall to phishing.",
+      "risk_statement": "The organisation misses its own training target, and the gap is widest among senior staff. Untrained staff are materially more likely to fall to phishing.",
       "corrective_action": "Escalate non-completion to line managers at 30 days and to executive leads at 60 days. Link completion to the appraisal process. Report completion rates by staff group monthly to the IG committee.",
       "action_owner": "Head of Information Governance / L&D",
-      "due_date": "2026-09-26",
+      "due_date": "2027-02-17",
+      "due_date_reason": "",
       "management_response": "Accepted, timescale agreed with management.",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "AWR-02": {
       "check_id": "AWR-02",
       "status": "compliant",
-      "observation": "Control tested and found to be operating effectively; no exceptions identified in the sample.",
+      "observation": "No exceptions in this example. Item level results are not included for controls that passed.",
       "evidence_ref": "WP-AWR-02",
-      "sample_size": "",
+      "sample_size": "As set out in the test procedure",
       "severity_override": "",
       "root_cause": "",
       "risk_statement": "",
       "corrective_action": "",
       "action_owner": "",
       "due_date": "",
+      "due_date_reason": "",
       "management_response": "",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "AWR-03": {
       "check_id": "AWR-03",
       "status": "compliant",
-      "observation": "Control tested and found to be operating effectively; no exceptions identified in the sample.",
+      "observation": "No exceptions in this example. Item level results are not included for controls that passed.",
       "evidence_ref": "WP-AWR-03",
-      "sample_size": "",
+      "sample_size": "As set out in the test procedure",
       "severity_override": "",
       "root_cause": "",
       "risk_statement": "",
       "corrective_action": "",
       "action_owner": "",
       "due_date": "",
+      "due_date_reason": "",
       "management_response": "",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     },
     "AWR-04": {
       "check_id": "AWR-04",
       "status": "compliant",
-      "observation": "Control tested and found to be operating effectively; no exceptions identified in the sample.",
+      "observation": "No exceptions in this example. Item level results are not included for controls that passed.",
       "evidence_ref": "WP-AWR-04",
-      "sample_size": "",
+      "sample_size": "As set out in the test procedure",
       "severity_override": "",
       "root_cause": "",
       "risk_statement": "",
       "corrective_action": "",
       "action_owner": "",
       "due_date": "",
+      "due_date_reason": "",
       "management_response": "",
-      "tested_on": "2026-07-28"
+      "tested_on": "2026-12-19"
     }
   }
 }

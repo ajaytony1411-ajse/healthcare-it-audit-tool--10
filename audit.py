@@ -181,6 +181,12 @@ def _print_status(audit: Audit):
     rule("-")
     print(f" OVERALL OPINION: {o['opinion']}")
 
+    review = audit.file_review()
+    if review:
+        print(f"\n File review: {len(review)} gap(s) to clear before issue")
+        for check_id, issue in review:
+            print(f"   {check_id:<8} {issue}")
+
     overdue = audit.overdue_actions()
     if overdue:
         print(f"\n {len(overdue)} corrective action(s) past their target date:")

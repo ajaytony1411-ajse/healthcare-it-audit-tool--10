@@ -48,6 +48,7 @@ class Result:
     corrective_action: str = ""
     action_owner: str = ""
     due_date: str = ""
+    due_date_reason: str = ""      # why a target is later than the standard deadline
     management_response: str = ""
     tested_on: str = ""
 
@@ -193,7 +194,7 @@ class Audit:
             "counts": counts,
             "assessed": assessed,
             "total": total,
-            "tested": total - counts["not_tested"],
+            "tested": assessed,
             "score": score,
             "risk": round(risk, 1),
             "rating": rating_for(score),
@@ -216,6 +217,38 @@ class Audit:
             r["check"]["id"],
         ))
         return rows
+
+    def file_review(self) -> list[tuple[str, str]]:
+        """Gaps a reviewer would send back before the report is issued.
+
+        A pass needs the same proof as a failure: what was seen, how much was
+        looked at and where the evidence is. A target later than the standard
+        deadline is allowed, but only with a recorded reason.
+        """
+        issues = []
+        for check in self.all_checks():
+            r = self.results.get(check["id"])
+            if r is None or r.status in ("not_tested", "not_applicable"):
+                continue
+            required = [("observation", "observation"), ("sample_size", "sample"),
+                        ("evidence_ref", "evidence reference")]
+            if r.is_finding():
+                required += [("root_cause", "root cause"), ("risk_statement", "risk"),
+                             ("corrective_action", "corrective action"),
+                             ("action_owner", "owner"), ("due_date", "target date")]
+            for key, label in required:
+                if not getattr(r, key).strip():
+                    issues.append((check["id"], f"{label} missing"))
+            if r.is_finding() and r.due_date and not r.due_date_reason:
+                start = date.fromisoformat(self.report_date) if self.report_date else date.today()
+                limit = start + timedelta(days=self.sla_days(self.finding_severity(check["id"])))
+                try:
+                    if date.fromisoformat(r.due_date) > limit:
+                        issues.append((check["id"], "target date is later than the standard "
+                                                    "deadline and no reason is recorded"))
+                except ValueError:
+                    issues.append((check["id"], "target date is not a valid date"))
+        return issues
 
     def overdue_actions(self, as_of: date | None = None) -> list[dict]:
         as_of = as_of or date.today()
@@ -250,7 +283,7 @@ def opinion_for(score: float | None, severity_breakdown: dict) -> str:
         return "Fieldwork incomplete - no opinion issued."
     critical = severity_breakdown.get("critical", 0)
     high = severity_breakdown.get("high", 0)
-    if critical:
+    if critical and score >= 60:
         return (
             f"Limited assurance at best. {critical} finding(s) were rated critical; these "
             "expose patient data or clinical service continuity to material risk and require "
